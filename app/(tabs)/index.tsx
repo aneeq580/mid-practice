@@ -1,5 +1,5 @@
 const hello = () => {
-  return "Hello, world!";
+  return "Hello, Sadam";
 };
 
 export default hello;
